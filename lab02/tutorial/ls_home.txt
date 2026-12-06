@@ -1,0 +1,45 @@
+total 7670
+drwxr-xr-x 1 Asus 197121       0 Dec  1 03:21 ./
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 ../
+-rw-r--r-- 1 Asus 197121     669 Nov 30 14:00 .bash_history
+-rw-r--r-- 1 Asus 197121      64 Nov 23 13:57 .gitconfig
+drwxr-xr-x 1 Asus 197121       0 Mar 16  2026 .matplotlib/
+drwxr-xr-x 1 Asus 197121       0 Nov 23 14:36 .thumbnails/
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 AppData/
+lrwxrwxrwx 1 Asus 197121      29 Sep  1  2025 Application Data -> /c/Users/Asus/AppData/Roaming/
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 Contacts/
+lrwxrwxrwx 1 Asus 197121      57 Sep  1  2025 Cookies -> /c/Users/Asus/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Asus 197121       0 Dec  5 23:45 Desktop/
+drwxr-xr-x 1 Asus 197121       0 May 13  2026 Documents/
+drwxr-xr-x 1 Asus 197121       0 Dec  5 20:05 Downloads/
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 Favorites/
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 Links/
+lrwxrwxrwx 1 Asus 197121      27 Sep  1  2025 Local Settings -> /c/Users/Asus/AppData/Local/
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 Music/
+lrwxrwxrwx 1 Asus 197121      23 Sep  1  2025 My Documents -> /c/Users/Asus/Documents/
+-rw-r--r-- 1 Asus 197121 5242880 Dec  4 02:31 NTUSER.DAT
+-rw-r--r-- 1 Asus 197121   73728 Dec  1 01:38 NTUSER.DAT{f2d58693-8729-11f0-8b67-a59b60f989f4}.TM.blf
+-rw-r--r-- 1 Asus 197121    4096 Dec  4 02:31 NTUSER.DAT{f2d58693-8729-11f0-8b67-a59b60f989f4}.TM.blf.cnpf
+-rw-r--r-- 1 Asus 197121  561152 Dec  1 01:38 NTUSER.DAT{f2d58693-8729-11f0-8b67-a59b60f989f4}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Asus 197121    4096 Dec  4 02:31 NTUSER.DAT{f2d58693-8729-11f0-8b67-a59b60f989f4}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 Asus 197121  561152 Dec  1 01:38 NTUSER.DAT{f2d58693-8729-11f0-8b67-a59b60f989f4}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 Asus 197121    4096 Dec  4 02:31 NTUSER.DAT{f2d58693-8729-11f0-8b67-a59b60f989f4}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 Asus 197121      65 Sep  1  2025 NetHood -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Asus 197121       0 Dec  6 00:44 OneDrive/
+drwxr-xr-x 1 Asus 197121       0 Nov 30 15:23 Pictures/
+lrwxrwxrwx 1 Asus 197121      65 Sep  1  2025 PrintHood -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+drwxr-xr-x 1 Asus 197121       0 Mar 16  2026 PyCharmMiscProject/
+drwxr-xr-x 1 Asus 197121       0 Nov 25 18:27 PycharmProjects/
+lrwxrwxrwx 1 Asus 197121      54 Sep  1  2025 Recent -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 Saved Games/
+drwxr-xr-x 1 Asus 197121       0 Sep  1  2025 Searches/
+lrwxrwxrwx 1 Asus 197121      54 Sep  1  2025 SendTo -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 Asus 197121      58 Sep  1  2025 Start Menu -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Asus 197121      57 Sep  1  2025 Templates -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 Asus 197121       0 May  4  2026 Videos/
+drwxr-xr-x 1 Asus 197121       0 May  8  2026 ansel/
+-rw-r--r-- 1 Asus 197121  786432 Sep  1  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 Asus 197121  393216 Sep  1  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 Asus 197121      20 Sep  1  2025 ntuser.ini
+drwxr-xr-x 1 Asus 197121       0 Nov  4 09:04 os_lab_Slivka/
+drwxr-xr-x 1 Asus 197121       0 Dec  5 03:56 spi-2026-g2-Slyvka/
