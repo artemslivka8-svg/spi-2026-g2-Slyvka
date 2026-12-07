@@ -1,0 +1,8 @@
+Filesystem     1K-blocks    Used Available Use% Mounted on
+udev              965348       0    965348   0% /dev
+tmpfs             201616    1212    200404   1% /run
+/dev/sda1       19353424 5774656  12570336  32% /
+tmpfs            1008076       8   1008068   1% /dev/shm
+tmpfs            1008080    3804   1004276   1% /tmp
+tmpfs             201612      52    201560   1% /run/user/1000
+none                1024       0      1024   0% /run/credentials/systemd-journald.service

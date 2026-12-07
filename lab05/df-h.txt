@@ -1,0 +1,8 @@
+Filesystem      Size  Used Avail Use% Mounted on
+udev            943M     0  943M   0% /dev
+tmpfs           197M  1.2M  196M   1% /run
+/dev/sda1        19G  5.6G   12G  32% /
+tmpfs           985M  8.0K  985M   1% /dev/shm
+tmpfs           985M  3.8M  981M   1% /tmp
+tmpfs           197M   52K  197M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
