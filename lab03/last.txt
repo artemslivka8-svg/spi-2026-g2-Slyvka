@@ -1,0 +1,13 @@
+slyvka   tty2                          Mon Dec  7 12:06 - still logged in
+gdm-gree tty1                          Mon Dec  7 12:05 - 12:06  (00:00)
+gdm-gree tty1                          Mon Dec  7 02:59 - 11:58  (08:59)
+gdm-gree tty1                          Mon Dec  7 02:01 - 12:05  (10:04)
+slyvka   tty2                          Sun Dec  6 21:39 - 12:05  (14:26)
+gdm-gree tty1                          Sun Dec  6 21:39 - 21:39  (00:00)
+gdm-gree tty1                          Sun Dec  6 21:39 - 21:39  (00:00)
+gdm-gree tty1                          Sun Dec  6 21:38 - 21:38  (00:00)
+slyvka   tty2                          Sun Dec  6 20:17 - 21:39  (01:21)
+gdm-gree tty1                          Sun Dec  6 20:17 - 20:17  (00:00)
+reboot   system boot  7.3.6+deb14-amd6 Sun Dec  6 20:16 - still running
+
+wtmpdb begins Sun Dec  6 20:16:43 2026

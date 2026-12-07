@@ -1,0 +1,197 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.6  28976 13108 ?        Ss   03:27   0:07 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    03:27   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    03:27   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-quota_events_unbound]
+root          13  0.0  0.0      0     0 ?        I    03:27   0:00 [kworker/u8:0-ipv6_addrconf]
+root          14  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-mm_percpu_wq]
+root          15  0.0  0.0      0     0 ?        S    03:27   0:01 [ksoftirqd/0]
+root          16  0.0  0.0      0     0 ?        I    03:27   0:07 [rcu_preempt]
+root          17  0.0  0.0      0     0 ?        S    03:27   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          18  0.0  0.0      0     0 ?        S    03:27   0:00 [rcu_exp_gp_kthread_worker]
+root          19  0.0  0.0      0     0 ?        S    03:27   0:00 [migration/0]
+root          20  0.0  0.0      0     0 ?        S    03:27   0:00 [kprobe-optimizer]
+root          21  0.0  0.0      0     0 ?        S    03:27   0:00 [idle_inject/0]
+root          22  0.0  0.0      0     0 ?        S    03:27   0:00 [cpuhp/0]
+root          23  0.0  0.0      0     0 ?        S    03:27   0:00 [cpuhp/1]
+root          24  0.0  0.0      0     0 ?        S    03:27   0:00 [idle_inject/1]
+root          25  0.0  0.0      0     0 ?        S    03:27   0:01 [migration/1]
+root          26  0.0  0.0      0     0 ?        S    03:27   0:03 [ksoftirqd/1]
+root          33  0.0  0.0      0     0 ?        S    03:27   0:00 [kdevtmpfs]
+root          34  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-inet_frag_wq]
+root          35  0.0  0.0      0     0 ?        I    03:27   0:00 [rcu_tasks_kthread]
+root          36  0.0  0.0      0     0 ?        I    03:27   0:00 [rcu_tasks_rude_kthread]
+root          37  0.0  0.0      0     0 ?        S    03:27   0:00 [kauditd]
+root          38  0.0  0.0      0     0 ?        S    03:27   0:00 [khungtaskd]
+root          39  0.0  0.0      0     0 ?        S    03:27   0:00 [oom_reaper]
+root          41  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-writeback]
+root          42  0.0  0.0      0     0 ?        S    03:27   0:17 [kcompactd0]
+root          43  0.0  0.0      0     0 ?        SN   03:27   0:00 [ksmd]
+root          45  0.0  0.0      0     0 ?        SN   03:27   0:15 [khugepaged]
+root          46  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-bio_complete]
+root          47  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-kblockd]
+root          48  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-blkcg_punt_bio]
+root          49  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-kintegrityd]
+root          50  0.0  0.0      0     0 ?        S    03:27   0:00 [irq/9-acpi]
+root          51  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-tpm_dev_wq]
+root          52  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-edac-poller]
+root          53  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-devfreq_wq]
+root          54  0.1  0.0      0     0 ?        S    03:27   0:53 [kswapd0]
+root          55  0.0  0.0      0     0 ?        I    03:27   0:36 [kdamond.0]
+root          57  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-kthrotld]
+root          59  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-acpi_thermal_pm]
+root          61  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-mld]
+root          62  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-ipv6_addrconf]
+root          63  0.0  0.0      0     0 ?        I    03:27   0:00 [kworker/u8:1-ipv6_addrconf]
+root          64  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-kstrp]
+root         147  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-ata_sff]
+root         148  0.0  0.0      0     0 ?        S    03:27   0:00 [scsi_eh_0]
+root         149  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-scsi_tmf_0]
+root         150  0.0  0.0      0     0 ?        S    03:27   0:00 [scsi_eh_1]
+root         151  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-scsi_tmf_1]
+root         153  0.0  0.0      0     0 ?        S    03:27   0:00 [scsi_eh_2]
+root         155  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-scsi_tmf_2]
+root         158  0.0  0.0      0     0 ?        S    03:27   0:00 [irq/18-vmwgfx]
+root         159  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/u11:0]
+root         161  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/u13:0-ttm]
+root         162  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-ttm]
+root         207  0.0  0.0      0     0 ?        S    03:27   0:01 [jbd2/sda1-8]
+root         208  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-ext4-rsv-conversion]
+root         602  0.0  0.3 310292  7840 ?        Ssl  03:27   0:01 /usr/libexec/accounts-daemon
+avahi        605  0.0  0.1   6804  3852 ?        Ss   03:27   0:00 avahi-daemon: running [Slyvka.local]
+root         606  0.0  0.1   6864  2516 ?        Ss   03:27   0:00 /usr/sbin/cron -f
+message+     607  0.0  0.4  12416  8204 ?        Ss   03:27   0:15 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+polkitd      614  0.0  0.6 314248 13980 ?        Ssl  03:27   0:05 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root         616  0.0  0.3 309656  7412 ?        Ssl  03:27   0:00 /usr/libexec/switcheroo-control
+root         618  0.0  0.4 545276  9372 ?        Ssl  03:27   0:01 /usr/libexec/udisks2/udisksd
+root         705  0.0  0.7 339476 15632 ?        Ssl  03:27   0:01 /usr/sbin/NetworkManager --no-daemon
+root         706  0.0  0.2  18732  4136 ?        Ss   03:27   0:01 /usr/sbin/wpa_supplicant -u -O DIR=/run/wpa_supplicant GROUP=netdev -x/etc/wpa_supplicant/
+root         752  0.0  0.3 391916  7060 ?        Ssl  03:27   0:00 /usr/sbin/ModemManager
+root         802  0.0  0.0      0     0 ?        I<   03:27   0:00 [kworker/R-cfg80211]
+root         803  0.0  0.3  18784  7576 ?        Ss   03:27   0:00 /usr/sbin/cupsd -l
+root         873  0.0  0.5 195044 11536 ?        Ssl  03:27   0:00 /usr/sbin/cups-browsed
+root        5640  0.0  0.0      0     0 ?        I<   03:28   0:00 [kworker/R-iprt-VBoxWQueue]
+root        5655  0.1  0.1 350148  2612 ?        Sl   03:28   0:55 /usr/bin/VBoxDRMClient
+root        5662  0.0  0.1 354584  3432 ?        Sl   03:28   0:10 /usr/sbin/VBoxService --pidfile /var/run/vboxadd-service.sh
+root        5832  0.0  0.5 385536 11904 ?        Ssl  03:28   0:01 /usr/sbin/gdm3
+rtkit       5886  0.0  0.1  87376  3356 ?        SNsl 03:28   0:01 /usr/libexec/rtkit-daemon
+colord      6001  0.0  0.6 318384 13796 ?        Ssl  03:28   0:00 /usr/libexec/colord
+root        6041  0.0  0.6 321444 12292 ?        Ssl  03:28   0:10 /usr/libexec/upowerd
+root        6204  0.0  0.4 309872  9164 ?        Ssl  03:28   0:00 /usr/libexec/power-profiles-daemon
+root        7458  0.0  1.4 654752 28832 ?        Ssl  03:28   0:04 /usr/libexec/fwupd/fwupd
+root        7477  0.0  0.0      0     0 ?        S    03:28   0:00 [psimon]
+root        8383  0.0  0.0      0     0 ?        I<   03:40   0:00 [kworker/u12:1-ttm]
+root        8384  0.0  0.0      0     0 ?        I<   03:40   0:00 [kworker/u13:1-ttm]
+root        8468  0.0  0.0      0     0 ?        I<   03:51   0:00 [kworker/u12:2-ttm]
+root       10484  0.0  0.0      0     0 ?        S    04:11   0:02 [psimon]
+root       10652  0.0  0.0      0     0 ?        I    04:18   0:13 [kworker/u10:1-events_unbound]
+root       16285  0.0  0.0      0     0 ?        I    08:00   0:04 [kworker/u9:0-flush-8:0]
+root       16811  0.0  0.0      0     0 ?        I<   09:12   0:11 [kworker/0:2H-kblockd]
+root       17411  0.0  0.0      0     0 ?        I<   09:23   0:02 [kworker/1:0H-kblockd]
+systemd+   17657  0.0  0.3  10604  6824 ?        Ss   10:10   0:04 /usr/lib/systemd/systemd-oomd
+systemd+   17658  0.0  0.3  84128  7140 ?        Ssl  10:10   0:00 /usr/lib/systemd/systemd-timesyncd
+root       17660  0.0  0.6  41764 14056 ?        Ss   10:10   0:01 /usr/lib/systemd/systemd-udevd
+root       17665  0.0  0.3   9848  6344 ?        Ss   10:10   0:00 /usr/lib/systemd/systemd-userdbd
+root       17677  0.0  0.0      0     0 ?        S    10:10   0:00 [psimon]
+root       17697  0.0  0.0      0     0 ?        S    10:10   0:00 [psimon]
+root       17717  0.0  0.0      0     0 ?        I<   12:05   0:02 [kworker/1:2H-kblockd]
+root       17719  0.0  0.0      0     0 ?        I<   12:05   0:00 [kworker/0:1H]
+root       17727  0.0  0.9  45504 19620 ?        Ss   12:05   0:01 /usr/lib/systemd/systemd-journald
+root       17744  0.0  0.4  12116  8300 ?        Ss   12:05   0:01 /usr/lib/systemd/systemd-logind
+root       18072  0.0  0.0      0     0 ?        I    12:05   0:00 [kworker/u10:3-flush-8:0]
+root       19606  0.0  0.6 387808 13640 ?        Sl   12:09   0:00 gdm-session-worker [pam/gdm-password]
+slyvka     19695  0.0  0.6  20324 13688 ?        Ss   12:09   0:00 /usr/lib/systemd/systemd --user
+slyvka     19697  0.0  0.2  19200  5028 ?        S    12:09   0:00 (sd-pam)
+slyvka     19717  0.0  0.3  10064  6596 ?        Ss   12:09   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+slyvka     19718  0.0  0.6 104316 13868 ?        Ssl  12:09   0:01 /usr/bin/pipewire
+slyvka     19720  0.0  0.5 184148 11544 ?        SLsl 12:09   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+slyvka     19723  0.0  0.1   7616  3808 ?        Ss   12:09   0:00 /usr/bin/mpris-proxy
+slyvka     19724  0.0  1.4 891436 29740 ?        Ssl  12:09   0:00 /usr/bin/wireplumber
+slyvka     19725  0.0  0.3  85032  7324 ?        Ssl  12:09   0:00 /usr/bin/pipewire -c filter-chain.conf
+slyvka     19727  0.0  0.6 171196 13436 ?        Ssl  12:09   0:00 /usr/bin/pipewire-pulse
+slyvka     19739  0.0  0.4 169904  8708 tty2     Ssl+ 12:09   0:00 /usr/libexec/gdm-wayland-session /usr/bin/gnome-session
+slyvka     19757  0.0  0.4 176348  8848 tty2     Sl+  12:09   0:00 /usr/libexec/gnome-session-init-worker gnome
+slyvka     19768  0.0  0.5 314816 10712 ?        Ssl  12:09   0:00 /usr/libexec/gvfsd
+slyvka     19778  0.0  0.4 326444 10060 ?        Sl   12:09   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+slyvka     19791  0.0  0.3  98348  7384 ?        Ssl  12:09   0:00 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+slyvka     19792  0.0  0.3  87788  7616 ?        Ssl  12:09   0:00 /usr/libexec/gnome-session-ctl --monitor
+slyvka     19796  0.0  0.3  10908  6880 ?        Ss   12:09   0:00 /usr/bin/ssh-agent -D
+slyvka     19817  0.0  0.6 745988 13292 ?        Ssl  12:09   0:00 /usr/libexec/gnome-session-service --session=gnome
+slyvka     19828  1.8 21.0 4062024 423820 ?      Ssl  12:09   2:13 /usr/bin/gnome-shell --mode=user
+slyvka     19853  0.0  0.4 382292  8496 ?        Ssl  12:09   0:00 /usr/libexec/at-spi-bus-launcher
+slyvka     19860  0.0  0.2   8724  4952 ?        S    12:09   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+slyvka     19862  0.0  0.3 169464  7612 ?        Sl   12:09   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+slyvka     19875  0.0  0.4 309288  8908 ?        Ssl  12:09   0:00 /usr/libexec/xdg-permission-store
+slyvka     19877  0.0  0.9 880212 19780 ?        Sl   12:09   0:00 /usr/libexec/gnome-shell-calendar-server
+slyvka     19890  0.0  2.3 1381384 47380 ?       Ssl  12:09   0:00 /usr/libexec/evolution-source-registry
+slyvka     19898  0.0  1.8 2663848 37884 ?       Sl   12:09   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+slyvka     19901  0.0  0.6 460996 13720 ?        Ssl  12:09   0:05 /usr/bin/ibus-daemon --panel disable
+slyvka     19903  0.0  0.6 255524 12416 ?        Ssl  12:09   0:00 /usr/libexec/gsd-a11y-settings
+slyvka     19904  0.0  0.6 254784 12312 ?        Ssl  12:09   0:00 /usr/libexec/gsd-color
+slyvka     19906  0.0  0.6 263336 13944 ?        Ssl  12:09   0:00 /usr/libexec/gsd-datetime
+slyvka     19907  0.0  0.6 392844 12392 ?        Ssl  12:09   0:00 /usr/libexec/gsd-housekeeping
+slyvka     19908  0.0  0.5 385444 10652 ?        Ssl  12:09   0:00 /usr/libexec/gsd-keyboard
+slyvka     19911  0.0  0.7 561888 15456 ?        Ssl  12:09   0:00 /usr/libexec/gsd-media-keys
+slyvka     19914  0.0  0.6 542668 13172 ?        Ssl  12:09   0:00 /usr/libexec/gsd-power
+slyvka     19917  0.0  0.7 329220 15792 ?        Ssl  12:09   0:00 /usr/libexec/gsd-print-notifications
+slyvka     19920  0.0  0.4 401320 10056 ?        Ssl  12:09   0:00 /usr/libexec/gsd-rfkill
+slyvka     19924  0.0  0.4 171536  9440 ?        Ssl  12:09   0:00 /usr/libexec/gsd-screensaver-proxy
+slyvka     19927  0.0  0.7 477352 14644 ?        Ssl  12:09   0:00 /usr/libexec/gsd-sharing
+slyvka     19929  0.0  0.4 314260  8652 ?        Sl   12:09   0:00 /usr/libexec/gsd-disk-utility-notify
+slyvka     19930  0.0  0.5 388136 11892 ?        Ssl  12:09   0:00 /usr/libexec/gsd-smartcard
+slyvka     19934  0.0  0.5 255704 11776 ?        Ssl  12:09   0:00 /usr/libexec/gsd-sound
+slyvka     19941  0.0  0.6 409216 12120 ?        Ssl  12:09   0:00 /usr/libexec/gsd-usb-protection
+slyvka     19947  0.0  0.6 391724 12668 ?        Ssl  12:09   0:00 /usr/libexec/gsd-wwan
+slyvka     20019  0.0  1.4 453300 28860 ?        Sl   12:09   0:00 /usr/libexec/goa-daemon
+slyvka     20021  0.0  0.4 170900  9988 ?        Sl   12:09   0:00 /usr/libexec/ibus-memconf
+slyvka     20023  0.0  1.7 498224 35796 ?        Sl   12:09   0:03 /usr/libexec/ibus-extension-gtk3
+slyvka     20029  0.0  0.4 310244 10036 ?        Sl   12:09   0:00 /usr/libexec/ibus-portal
+slyvka     20036  0.0  3.9 257872 80316 ?        S    12:09   0:00 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.ONB9Z3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients -enable-ei-portal
+slyvka     20038  0.0  0.7 474872 14136 ?        Sl   12:09   0:00 /usr/libexec/gsd-printer
+slyvka     20044  0.0  4.8 1204528 96884 ?       Ssl  12:09   0:06 /usr/bin/gnome-software --gapplication-service
+slyvka     20045  0.0  1.2 731160 25672 ?        SNsl 12:09   0:00 /usr/libexec/localsearch-3
+slyvka     20047  0.0  1.1 558936 23272 ?        Ssl  12:09   0:00 /usr/libexec/xdg-desktop-portal
+slyvka     20052  0.0  1.8 2663860 38224 ?       Sl   12:09   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+slyvka     20112  0.0  1.3 907960 27152 ?        Ssl  12:09   0:00 /usr/libexec/evolution-calendar-factory
+slyvka     20127  0.0  0.5 389932 11860 ?        Sl   12:09   0:00 /usr/libexec/goa-identity-service
+slyvka     20141  0.0  0.4 622304  9680 ?        Ssl  12:09   0:00 /usr/libexec/xdg-document-portal
+root       20152  0.0  0.1   2596  2044 ?        Ss   12:09   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+slyvka     20157  0.0  2.0 746836 41356 ?        Ssl  12:09   0:00 /usr/libexec/xdg-desktop-portal-gnome
+slyvka     20158  0.0  0.6 391484 13340 ?        Ssl  12:09   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+slyvka     20166  0.0  1.6 759576 33104 ?        Ssl  12:09   0:00 /usr/libexec/evolution-addressbook-factory
+slyvka     20174  0.0  0.4 309600  9404 ?        Ssl  12:09   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+slyvka     20189  0.0  0.4 310576  9884 ?        Ssl  12:09   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+slyvka     20199  0.0  0.4 309532  9220 ?        Ssl  12:09   0:00 /usr/libexec/gvfs-goa-volume-monitor
+slyvka     20207  0.0  0.6 393580 12240 ?        Ssl  12:09   0:01 /usr/libexec/gvfs-afc-volume-monitor
+slyvka     20215  0.0  0.5 171024 10288 ?        Sl   12:09   0:01 /usr/libexec/ibus-engine-simple
+slyvka     20254  0.0  0.4 170656  9388 ?        Ssl  12:09   0:00 /usr/libexec/gvfsd-metadata
+slyvka     20433  0.0  0.6 250576 12956 ?        Ssl  12:09   0:00 /usr/libexec/gsd-xsettings
+slyvka     20451  0.0  0.0  14156  1656 ?        S    12:09   0:00 /usr/bin/VBoxClient --clipboard
+slyvka     20452  0.0  6.0 1153496 122424 ?      Sl   12:09   0:00 /usr/libexec/mutter-x11-frames
+slyvka     20454  0.0  0.1 212980  3984 ?        Sl   12:09   0:00 /usr/bin/VBoxClient --clipboard
+slyvka     20483  0.0  0.0  14156  1720 ?        S    12:09   0:00 /usr/bin/VBoxClient --vmsvga-session
+slyvka     20488  0.0  0.1 146260  2468 ?        Sl   12:09   0:02 /usr/bin/VBoxClient --vmsvga-session
+slyvka     20507  0.0  4.1 424384 84276 ?        Sl   12:09   0:00 /usr/libexec/ibus-x11
+slyvka     20513  0.0  1.3 488920 26228 ?        Ssl  12:09   0:00 /usr/libexec/xdg-desktop-portal-gtk
+slyvka     20569  0.0  0.3 167088  6924 ?        Ssl  12:09   0:00 /usr/libexec/dconf-service
+slyvka     20869  0.8 19.0 1774344 383584 ?      Sl   12:09   0:59 /usr/bin/ptyxis --gapplication-service
+slyvka     20905  0.0  0.4 241752  8088 ?        Ssl  12:09   0:01 /usr/libexec/ptyxis-agent --socket-fd=3 --rlimit-nofile=1024
+slyvka     20934  0.0  0.4  10100  8304 pts/0    Ss   12:09   0:00 /usr/bin/bash
+root       21469  0.1  0.0      0     0 ?        I    12:38   0:06 [kworker/0:2-ata_sff]
+slyvka     21483  0.2 14.7 1719556 296680 ?      Sl   12:38   0:11 /usr/bin/gnome-text-editor --gapplication-service
+root       21672  0.0  0.0      0     0 ?        I    12:59   0:02 [kworker/1:2-ata_sff]
+root       21679  0.0  0.0      0     0 ?        I    13:06   0:00 [kworker/u9:1-flush-8:0]
+root       21761  0.0  0.0      0     0 ?        I    13:10   0:00 [kworker/u9:3-events_unbound]
+root       21894  0.0  0.0      0     0 ?        I    14:03   0:00 [kworker/1:0-events]
+root       21927  0.0  0.0      0     0 ?        I    14:04   0:00 [kworker/0:1-events]
+root       21957  0.0  0.3  10380  6344 ?        S    14:05   0:00 systemd-userwork: waiting...
+root       21959  0.0  0.3  10380  6440 ?        S    14:05   0:00 systemd-userwork: waiting...
+root       21969  0.0  0.3  10380  6344 ?        S    14:06   0:00 systemd-userwork: waiting...
+root       21981  0.0  0.0      0     0 ?        I    14:08   0:00 [kworker/1:1]
+root       21995  0.0  0.0      0     0 ?        I    14:09   0:00 [kworker/0:0-ata_sff]
+slyvka     21996  0.0  0.3   9696  6428 pts/0    R+   14:09   0:00 ps aux

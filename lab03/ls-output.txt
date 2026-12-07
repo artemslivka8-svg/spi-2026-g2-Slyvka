@@ -1,0 +1,170 @@
+last.txt
+ls-output.txt
+pomoc.txt
+PoryRoku
+ps-output.txt
+pwd.txt
+whoami.txt
+who.txt
+w.txt
+.:
+last.txt
+ls-output.txt
+pomoc.txt
+PoryRoku
+ps-output.txt
+pwd.txt
+whoami.txt
+who.txt
+w.txt
+
+./PoryRoku:
+Jesien
+Lato
+Wiosna
+Zima
+
+./PoryRoku/Jesien:
+Listopad
+Pazdziernik
+Wrzesien
+
+./PoryRoku/Jesien/Listopad:
+
+./PoryRoku/Jesien/Pazdziernik:
+
+./PoryRoku/Jesien/Wrzesien:
+
+./PoryRoku/Lato:
+Czerwiec
+Lipiec
+Sierpien
+
+./PoryRoku/Lato/Czerwiec:
+
+./PoryRoku/Lato/Lipiec:
+
+./PoryRoku/Lato/Sierpien:
+
+./PoryRoku/Wiosna:
+Kwiecien
+Maj
+Marzec
+
+./PoryRoku/Wiosna/Kwiecien:
+
+./PoryRoku/Wiosna/Maj:
+
+./PoryRoku/Wiosna/Marzec:
+
+./PoryRoku/Zima:
+Grudzien
+Luty
+Styczen
+
+./PoryRoku/Zima/Grudzien:
+
+./PoryRoku/Zima/Luty:
+
+./PoryRoku/Zima/Styczen:
+last.txt
+ls-output.txt
+pomoc.txt
+PoryRoku
+ps-output.txt
+pwd.txt
+whoami.txt
+who.txt
+w.txt
+last.txt, ls-output.txt, pomoc.txt, PoryRoku, ps-output.txt, pwd.txt,
+whoami.txt, who.txt, w.txt
+.
+..
+last.txt
+ls-output.txt
+pomoc.txt
+PoryRoku
+ps-output.txt
+pwd.txt
+whoami.txt
+who.txt
+w.txt
+last.txt
+ls-output.txt
+pomoc.txt
+PoryRoku/
+ps-output.txt
+pwd.txt
+whoami.txt
+who.txt
+w.txt
+total 72
+-rw-rw-r-- 1 slyvka slyvka   843 Dec  7 14:09 last.txt
+-rw-rw-r-- 1 slyvka slyvka  1086 Dec  7 14:29 ls-output.txt
+-rw-rw-r-- 1 slyvka slyvka 23687 Dec  7 14:08 pomoc.txt
+drwxrwxr-x 6 slyvka slyvka  4096 Dec  7 14:14 PoryRoku
+-rw-rw-r-- 1 slyvka slyvka 19081 Dec  7 14:09 ps-output.txt
+-rw-rw-r-- 1 slyvka slyvka    38 Dec  7 14:10 pwd.txt
+-rw-rw-r-- 1 slyvka slyvka     7 Dec  7 14:08 whoami.txt
+-rw-rw-r-- 1 slyvka slyvka    78 Dec  7 14:09 who.txt
+-rw-rw-r-- 1 slyvka slyvka   239 Dec  7 14:09 w.txt
+w.txt
+who.txt
+whoami.txt
+pwd.txt
+ps-output.txt
+PoryRoku
+pomoc.txt
+ls-output.txt
+last.txt
+PoryRoku
+last.txt
+ls-output.txt
+pomoc.txt
+ps-output.txt
+pwd.txt
+whoami.txt
+who.txt
+w.txt
+ls-output.txt
+PoryRoku
+pwd.txt
+ps-output.txt
+last.txt
+w.txt
+who.txt
+whoami.txt
+pomoc.txt
+total 80
+drwxrwxr-x 7 slyvka slyvka  4096 Dec  7 14:06 ..
+-rw-rw-r-- 1 slyvka slyvka 23687 Dec  7 14:08 pomoc.txt
+-rw-rw-r-- 1 slyvka slyvka     7 Dec  7 14:08 whoami.txt
+-rw-rw-r-- 1 slyvka slyvka    78 Dec  7 14:09 who.txt
+-rw-rw-r-- 1 slyvka slyvka   239 Dec  7 14:09 w.txt
+-rw-rw-r-- 1 slyvka slyvka   843 Dec  7 14:09 last.txt
+-rw-rw-r-- 1 slyvka slyvka 19081 Dec  7 14:09 ps-output.txt
+-rw-rw-r-- 1 slyvka slyvka    38 Dec  7 14:10 pwd.txt
+drwxrwxr-x 6 slyvka slyvka  4096 Dec  7 14:14 PoryRoku
+drwxrwxr-x 3 slyvka slyvka  4096 Dec  7 14:29 .
+-rw-rw-r-- 1 slyvka slyvka  1865 Dec  7 14:29 ls-output.txt
+pomoc.txt
+ps-output.txt
+PoryRoku
+ls-output.txt
+last.txt
+w.txt
+who.txt
+pwd.txt
+whoami.txt
+total 80K
+-rw-rw-r-- 1 slyvka slyvka  24K Dec  7 14:08 pomoc.txt
+-rw-rw-r-- 1 slyvka slyvka  19K Dec  7 14:09 ps-output.txt
+drwxrwxr-x 3 slyvka slyvka 4.0K Dec  7 14:29 .
+drwxrwxr-x 7 slyvka slyvka 4.0K Dec  7 14:06 ..
+drwxrwxr-x 6 slyvka slyvka 4.0K Dec  7 14:14 PoryRoku
+-rw-rw-r-- 1 slyvka slyvka 2.6K Dec  7 14:29 ls-output.txt
+-rw-rw-r-- 1 slyvka slyvka  843 Dec  7 14:09 last.txt
+-rw-rw-r-- 1 slyvka slyvka  239 Dec  7 14:09 w.txt
+-rw-rw-r-- 1 slyvka slyvka   78 Dec  7 14:09 who.txt
+-rw-rw-r-- 1 slyvka slyvka   38 Dec  7 14:10 pwd.txt
+-rw-rw-r-- 1 slyvka slyvka    7 Dec  7 14:08 whoami.txt
