@@ -1,2 +1,0 @@
-cat: /usr/bin/cat /usr/share/man/man1/cat.1.gz
-/usr/bin/cat
