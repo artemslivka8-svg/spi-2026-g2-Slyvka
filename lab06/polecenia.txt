@@ -1,0 +1,4 @@
+
+cd - zmiana katalogu
+ls - lista plikow
+pwd sciezka katalogu
