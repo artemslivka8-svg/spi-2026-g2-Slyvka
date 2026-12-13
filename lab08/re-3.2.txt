@@ -1,0 +1,21 @@
+krab	Nauka algorytmów	2022	Heineman, George
+suhak	Wydajność Javy	2020	Oaks, Scott
+krogulec	Raspberry Pi. Receptury	2020	Monk, Simon
+dzik	React od podstaw	2021	Porcello, Eve
+5	Gerda
+6	Krystyna
+6	Sara
+5	Leszek
+5	Eligiusz
+5	Emilia
+6	Oliwia
+obraz002.jpg
+obraz004.jpg
+obraz006.jpg
+obraz008.jpg
+obraz010.jpg
+obraz012.jpg
+obraz014.jpg
+obraz016.jpg
+obraz018.jpg
+obraz020.jpg
